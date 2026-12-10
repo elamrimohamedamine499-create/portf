@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Elamri Mohamed Amine — Portfolio</title>
+  <meta name="description" content="Portfolio personnel d’Elamri Mohamed Amine, étudiant en 2e année d’informatique de gestion à l’ESSECT et membre du club InfoLab.">
+  <meta name="claude:search" content="Portfolio personnel en français d’Elamri Mohamed Amine, étudiant en informatique de gestion à l’ESSECT et membre du club InfoLab. Présente son profil, ses compétences, ses projets et son contact.">
+  <meta property="og:title" content="Elamri Mohamed Amine — Portfolio">
+  <meta property="og:description" content="Étudiant en 2e année d’informatique de gestion à l’ESSECT • E-Business, ERP, IA & Automatisation.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2317233d'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='26' fill='%23ffc247'%3EEMA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="nav-shell">
+      <div class="w nav-bar">
+        <a class="brand" href="#top" aria-label="Accueil Elamri Mohamed Amine">
+          <span class="brand-mark">EMA</span>
+          <span class="brand-text">Elamri M. Amine</span>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+          <a href="#moi">À propos</a>
+          <a href="#skills">Compétences</a>
+          <a href="#projets">Projets</a>
+          <a href="#parcours">Parcours</a>
+          <a href="#contact">Contact</a>
+          <button class="theme-btn" id="themeToggle" type="button" aria-label="Changer le thème" title="Changer le thème">
+            <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </div>
+
+    <div class="w hero">
+      <div class="hero-copy">
+        <div class="status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Disponible pour un stage en développement web</span>
+        </div>
+
+        <h1>Elamri Mohamed Amine</h1>
+
+        <p class="hero-lead">
+          Étudiant en 2e année d’informatique de gestion à l’<strong>ESSECT</strong> et membre du club universitaire <strong>InfoLab</strong>. J’apprends en construisant des projets concrets.
+        </p>
+
+        <div class="focus-line" aria-live="polite">
+          <span class="focus-label">Centres d’intérêt :</span>
+          <span class="focus-rotator" id="focusRotator">E-Business</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projets">
+            <span>Voir mes projets</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#contact">Travaillons ensemble</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <img alt="Portrait d’Elamri Mohamed Amine" src="assets/image-1.jpg" width="720" height="960">
+          <div class="floating-badge badge-top">
+            <span class="badge-kicker">ESSECT</span>
+            <span class="badge-val">2e année IG</span>
+          </div>
+          <div class="floating-badge badge-bottom">
+            <span class="badge-kicker">Club</span>
+            <span class="badge-val">InfoLab</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="w">
+    <section id="moi" class="reveal">
+      <div class="section-head">
+        <span class="eyebrow">Profil</span>
+        <h2>À propos de moi</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <p class="about-text">
+            Je suis autonome, discipliné, curieux, persévérant et pratique. Je m’intéresse à l’e-business, à l’ERP, à l’IA et à l’automatisation. Mon objectif : créer des solutions numériques utiles aux entreprises.
+          </p>
+          <div class="traits" aria-label="Qualités personnelles">
+            <span class="trait-chip">Autonome</span>
+            <span class="trait-chip">Discipliné</span>
+            <span class="trait-chip">Curieux</span>
+            <span class="trait-chip">Persévérant</span>
+            <span class="trait-chip">Pratique</span>
+          </div>
+        </div>
+
+        <div class="domains-card">
+          <h3>Domaines qui me passionnent</h3>
+          <ul class="domain-list">
+            <li><span class="domain-dot"></span><div><strong>E-Business</strong><span>Stratégie numérique et expériences e-commerce</span></div></li>
+            <li><span class="domain-dot"></span><div><strong>ERP</strong><span>Gestion intégrée et processus d’entreprise</span></div></li>
+            <li><span class="domain-dot"></span><div><strong>IA &amp; Automatisation</strong><span>Assistants intelligents et gains de productivité</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="reveal">
+      <div class="section-head section-head-row">
+        <div>
+          <span class="eyebrow">Savoir-faire</span>
+          <h2>Compétences</h2>
+        </div>
+        <div class="filter-group" role="tablist" aria-label="Filtrer les compétences par niveau">
+          <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">Toutes</button>
+          <button class="filter-btn" type="button" data-filter="mastered" role="tab" aria-selected="false">Je maîtrise</button>
+          <button class="filter-btn" type="button" data-filter="basics" role="tab" aria-selected="false">J’ai les bases</button>
+          <button class="filter-btn" type="button" data-filter="learning" role="tab" aria-selected="false">J’apprends</button>
+        </div>
+      </div>
+
+      <div class="skills-list" id="skillsList">
+        <div class="row skill-item" data-level="mastered">
+          <div class="skill-meta">
+            <span class="level-tag level-mastered">Je maîtrise</span>
+            <h3>HTML et CSS</h3>
+          </div>
+          <div class="skill-detail">
+            <p>Structuration sémantique HTML5, mise en page responsive avec Flexbox et CSS Grid, animations et thèmes clair/sombre.</p>
+            <div class="tag-row">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">Responsive</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="row skill-item" data-level="basics">
+          <div class="skill-meta">
+            <span class="level-tag level-basics">J’ai les bases</span>
+            <h3>JavaScript &amp; Langage C</h3>
+          </div>
+          <div class="skill-detail">
+            <p>JavaScript (DOM, événements, formulaires dynamiques), langage C (structures, pointeurs, listes chaînées).</p>
+            <div class="tag-row">
+              <span class="tech-tag">JavaScript DOM</span>
+              <span class="tech-tag">Événements</span>
+              <span class="tech-tag">Langage C</span>
+              <span class="tech-tag">Pointeurs &amp; Listes chaînées</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="row skill-item" data-level="learning">
+          <div class="skill-meta">
+            <span class="level-tag level-learning">J’apprends</span>
+            <h3>Java, SQL &amp; Bases de données</h3>
+          </div>
+          <div class="skill-detail">
+            <p>Java orienté objet, SQL, modélisation et normalisation des bases de données.</p>
+            <div class="tag-row">
+              <span class="tech-tag">Java POO</span>
+              <span class="tech-tag">SQL</span>
+              <span class="tech-tag">Modélisation BDD</span>
+              <span class="tech-tag">Normalisation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets" class="reveal">
+      <div class="section-head">
+        <span class="eyebrow">Réalisations</span>
+        <h2>Projets</h2>
+      </div>
+
+      <div class="projects">
+        <article class="project-card" data-project="gymai">
+          <div class="project-top">
+            <span class="project-badge">Chatbot • Multilingue</span>
+            <span class="project-num">01</span>
+          </div>
+          <h3>GymAI</h3>
+          <p>Un chatbot pour salle de sport en JavaScript. Il reconnaît des mots-clés et répond en darija, français ou anglais.</p>
+          <div class="tag-row">
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">Darija / FR / EN</span>
+          </div>
+          <button class="card-action" type="button" data-open-modal="gymai">
+            <span>Tester la démo</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </article>
+
+        <article class="project-card" data-project="mochkelti">
+          <div class="project-top">
+            <span class="project-badge">CivicTech • Agent IA</span>
+            <span class="project-num">02</span>
+          </div>
+          <h3>MochkeltiTN</h3>
+          <p>Une idée d’application, conçue pour un devoir : les citoyens signalent un problème et un agent IA rédige la réclamation.</p>
+          <div class="tag-row">
+            <span class="tech-tag">Agent IA</span>
+            <span class="tech-tag">Concept App</span>
+          </div>
+          <button class="card-action" type="button" data-open-modal="mochkelti">
+            <span>Voir le workflow</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </article>
+
+        <article class="project-card" data-project="shoply">
+          <div class="project-top">
+            <span class="project-badge">E-Commerce • Leadership</span>
+            <span class="project-num">03</span>
+          </div>
+          <h3>SHOPLY</h3>
+          <p>Projet d’équipe sur une entreprise e-commerce fictive, avec le rôle de chef de projet.</p>
+          <div class="tag-row">
+            <span class="tech-tag">E-Business</span>
+            <span class="tech-tag">Chef de projet</span>
+          </div>
+          <button class="card-action" type="button" data-open-modal="shoply">
+            <span>Découvrir le rôle</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <section id="parcours" class="reveal">
+      <div class="section-head">
+        <span class="eyebrow">Engagement</span>
+        <h2>Mon parcours en plus</h2>
+      </div>
+
+      <div class="parcours-grid">
+        <div class="row">
+          <div>
+            <span class="parcours-tag">Vie associative</span>
+            <h3>InfoLab</h3>
+          </div>
+          <p>Membre du club universitaire InfoLab à l’ESSECT, un espace d’échange et de pratique autour de l’informatique et des projets étudiants.</p>
+        </div>
+
+        <div class="row">
+          <div>
+            <span class="parcours-tag">Certification</span>
+            <h3>Blockchain</h3>
+          </div>
+          <p>Certificat de formation obtenu à InfoLab ESSECT.</p>
+        </div>
+
+        <div class="row">
+          <div>
+            <span class="parcours-tag">Transmission</span>
+            <h3>Tutorat</h3>
+          </div>
+          <p>J’aide des lycéens en informatique et en Python.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="w footer-grid">
+      <div>
+        <span class="eyebrow eyebrow-light">Contact</span>
+        <h2>Travaillons ensemble</h2>
+        <p class="footer-lead">Je cherche un stage en développement web pour mettre mes compétences en pratique et contribuer à des projets concrets.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:elamrimohamedamine499@gmail.com">Envoyer un e-mail</a>
+          <button class="btn btn-outline-light" id="copyEmailBtn" type="button">
+            Copier l’adresse
+          </button>
+        </div>
+        <p class="email-line">
+          <a href="mailto:elamrimohamedamine499@gmail.com" id="emailAddress">elamrimohamedamine499@gmail.com</a>
+        </p>
+      </div>
+
+      <div class="footer-card">
+        <h3>Liens rapides</h3>
+        <ul>
+          <li><a href="https://github.com/elamrimohamedamine499-create" target="_blank" rel="noopener noreferrer">GitHub — elamrimohamedamine499-create</a></li>
+          <li><a href="#projets">Projets réalisés</a></li>
+          <li><a href="#skills">Compétences techniques</a></li>
+          <li><a href="#top">Haut de page ↑</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="w footer-bottom">
+      <span>© <span id="currentYear">2026</span> Elamri Mohamed Amine — ESSECT</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Project Modal -->
+  <dialog class="project-modal" id="projectModal" aria-labelledby="modalTitle">
+    <div class="modal-header">
+      <div>
+        <span class="eyebrow" id="modalBadge">Projet</span>
+        <h3 id="modalTitle">Titre</h3>
+      </div>
+      <button class="modal-close" id="modalClose" type="button" aria-label="Fermer la fenêtre">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
